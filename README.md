@@ -31,11 +31,11 @@ Users can also train and visualize 3D Gaussian splats using the reconstructed ca
 flowchart TD
     A[Input Images] --> B[Feature Extraction]
     B --> C[Feature Matching]
-    C --> D[Structure from Motion]
+    C --> D[GLOMAP - Global SfM]
     D --> E[Camera Poses and Sparse Point Cloud]
-    E --> F[Reconstruction Analysis]
-    E --> G[Gaussian Splatting]
-    A --> G
+    E --> F[Reconstruction Error Analysis]
+    E --> G[3D Gaussian Splat Training]
+    G --> H[Gaussian Splat Visualization]
 ```
 
 ## Getting Started
