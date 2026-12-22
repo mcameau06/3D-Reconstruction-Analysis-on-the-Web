@@ -72,4 +72,4 @@ A browser with WebGPU support is required.
 
 ## Notes
 
-- The included Buddha photographs in `public/buddha_mini6/` are from Simone Gasparini, Fabien Castan, & Yann Lanthony. (2017). Buddha Dataset (Version 1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.1203283.
+- The included Buddha photographs from the example are from Simone Gasparini, Fabien Castan, & Yann Lanthony. (2017). Buddha Dataset (Version 1.0) [Data set]. Zenodo. http://doi.org/10.5281/zenodo.1203283.
