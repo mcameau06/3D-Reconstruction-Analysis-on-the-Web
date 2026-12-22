@@ -1,10 +1,11 @@
-// Two graphs over the cameras. In both, each camera is a node, and an edge
-// is stored as { a, b, count } under the key "a-b" (a < b).
+// The view graph: each camera is a node, and an edge joins two cameras that are
+// related. An edge is stored as { a, b, count } under the key "a-b" (a < b).
+// What "related" means gives two kinds of edges, and so two ways to build it:
 //
-// Covisibility graph: two cameras are connected when they both saw at least
-//   one of the same reconstructed 3D points. count = shared points.
-// Matching graph: two cameras are connected when the matcher found feature
-//   matches between them. count = raw feature matches.
+// Covisibility edges: two cameras both saw at least one of the same
+//   reconstructed 3D points. count = shared points.
+// Matching edges: the matcher found feature matches between two cameras.
+//   count = raw feature matches.
 
 // A point's track lists the [image index, keypoint index] pairs that saw it.
 export function buildCovisibilityGraph({ points }) {

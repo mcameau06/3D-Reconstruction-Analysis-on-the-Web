@@ -90,7 +90,7 @@ src/
   lib/                  Feature extraction, matching, geometry and reconstruction utilities
     lightglue.js        Batched SuperPoint + LightGlue inference
     inlierRatio.js      Pairwise epipolar consistency
-    viewGraph.js        Matching and covisibility graphs
+    viewGraph.js        View graph (matching and covisibility edges)
     stats.js            Reconstruction statistics
     splat.js            Gaussian splat training integration
     storage/            Local persistence

@@ -169,8 +169,8 @@ function cameraControls(pane, state, actions) {
     folder.addBinding(state, "graphType", {
         label: "Graph",
         options: {
-            Covisibility: "covisibility",   // shared 3D points
-            Matching: "matching"            // raw feature matches
+            Covisibility: "covisibility",   // edges from shared 3D points
+            View: "matching"                // edges from raw feature matches
         }
     }).on("change", () => actions.onViewGraphChange());
     let binding = null;
